@@ -107,7 +107,7 @@ export default function Contact() {
                   <div>
                     <h4 className="text-xs text-gray-400 font-bold uppercase tracking-wider mb-1 leading-none">Phone Call Support</h4>
                     <p className="text-sm text-gray-200 mt-1.5 font-bold">
-                      <a href="tel:+6479896359" className="hover:text-brand-red transition-colors">+64 7-989 6359</a>
+                      <a href="tel:+16479896359" className="hover:text-brand-red transition-colors">+164 7-989 6359</a>
                     </p>
                     <p className="text-[10px] text-gray-500 mt-1.5 leading-none">Mon-Fri: 8am - 5:30pm | Sat: 8am - 1pm</p>
                   </div>
@@ -158,7 +158,7 @@ export default function Contact() {
                 <p className="text-[11px] text-gray-500">Need immediate tow coordination or roadside advice?</p>
               </div>
               <a
-                href="tel:+6479896359"
+                href="tel:+16479896359"
                 id="btn-contact-call"
                 className="bg-brand-red hover:bg-brand-red-hover text-white font-bold text-xs py-3 px-5 rounded-lg transition-colors shadow-sm inline-flex items-center gap-1.5 uppercase tracking-wide cursor-pointer text-center"
               >

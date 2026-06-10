@@ -127,7 +127,7 @@ export default function WhyChooseUs() {
             <p className="text-xs text-gray-500">We inspect all work before delivery and use industry-standard diagnostics to ensure safety.</p>
           </div>
           <a
-            href="tel:+6479896359"
+            href="tel:+16479896359"
             className="shrink-0 bg-brand-dark hover:bg-brand-dark/90 text-white font-semibold text-xs py-2.5 px-5 rounded-lg transition-colors border border-transparent"
           >
             Call Advisory Desk

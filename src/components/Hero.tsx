@@ -135,7 +135,7 @@ export default function Hero({ onOpenQuote }: HeroProps) {
 
               <div className="bg-slate-50 border border-slate-100 p-3.5 rounded text-xs flex justify-between items-center mt-2 text-slate-600">
                 <span>Want direct priority support?</span>
-                <a href="tel:+6479896359" className="text-[#D62828] font-bold hover:underline">
+                <a href="tel:+16479896359" className="text-[#D62828] font-bold hover:underline">
                   Call mechanical expert
                 </a>
               </div>

@@ -25,7 +25,7 @@ export default function FAQ() {
     },
     {
       question: 'How can I schedule an appointment?',
-      answer: 'You can schedule by clicking "Get Service Quote" anywhere on this website to input your vehicle detail request, calling us directly at +64 7-989 6359 to select an open timeslot, or dropping by our Niagara Falls workshop address at 7868 Oakwood Dr Suite A. We offer fast service check-ins.'
+      answer: 'You can schedule by clicking "Get Service Quote" anywhere on this website to input your vehicle detail request, calling us directly at +164 7-989 6359 to select an open timeslot, or dropping by our Niagara Falls workshop address at 7868 Oakwood Dr Suite A. We offer fast service check-ins.'
     }
   ];
 
@@ -98,8 +98,8 @@ export default function FAQ() {
             Have a different automotive problem? Talk to a technician right now.
           </p>
           <div className="mt-3 flex flex-wrap justify-center gap-4">
-            <a href="tel:+6479896359" className="text-xs bg-brand-red hover:bg-brand-red-hover text-white font-bold py-2.5 px-6 rounded-lg transition-colors inline-block shadow-sm">
-              Call Advisor: +64 7-989 6359
+            <a href="tel:+16479896359" className="text-xs bg-brand-red hover:bg-brand-red-hover text-white font-bold py-2.5 px-6 rounded-lg transition-colors inline-block shadow-sm">
+              Call Advisor: +164 7-989 6359
             </a>
             <a href="#contact" className="text-xs bg-transparent border border-white/20 hover:bg-white/5 text-white font-semibold py-2.5 px-5 rounded-lg transition-all inline-block">
               Send Email Message

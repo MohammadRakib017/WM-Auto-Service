@@ -213,7 +213,7 @@ export default function Services({ onSelectService }: ServicesProps) {
               Get Computer Scan
             </button>
             <a
-              href="tel:+6479896359"
+              href="tel:+16479896359"
               className="w-full md:w-auto bg-brand-white/10 hover:bg-brand-white/15 text-white border border-white/20 text-xs font-bold px-6 py-3.5 rounded-lg transition-all text-center"
             >
               Call Specialist

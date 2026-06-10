@@ -40,7 +40,7 @@ export default function Navbar({ onOpenQuote }: NavbarProps) {
           <div className="flex flex-wrap justify-center sm:justify-start gap-4 text-slate-500">
             <span className="flex items-center gap-1">
               <Phone size={13} className="text-[#D62828]" />
-              <span>Call: <a href="tel:+6479896359" className="hover:text-[#D62828] transition-colors font-medium">+64 7-989 6359</a></span>
+              <span>Call: <a href="tel:+16479896359" className="hover:text-[#D62828] transition-colors font-medium">+164 7-989 6359</a></span>
             </span>
             <span className="flex items-center gap-1">
               <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
@@ -105,7 +105,7 @@ export default function Navbar({ onOpenQuote }: NavbarProps) {
             <div className="flex items-center gap-5">
               <div className="text-right hidden sm:block">
                 <p className="text-[10px] text-slate-400 font-bold tracking-widest leading-none">CALL NOW</p>
-                <p className="text-[#D62828] text-lg font-extrabold leading-tight">+64 7-989 6359</p>
+                <p className="text-[#D62828] text-lg font-extrabold leading-tight">+164 7-989 6359</p>
               </div>
 
               <button
@@ -117,7 +117,7 @@ export default function Navbar({ onOpenQuote }: NavbarProps) {
               </button>
 
               <button
-                onClick={() => window.open('tel:+6479896359')}
+                onClick={() => window.open('tel:+16479896359')}
                 className="sm:hidden bg-slate-50 text-[#D62828] p-2.5 rounded-lg border border-slate-200 hover:bg-slate-100 transition-colors"
                 aria-label="Call Now"
               >
@@ -167,10 +167,10 @@ export default function Navbar({ onOpenQuote }: NavbarProps) {
                     Book Service
                   </button>
                   <a
-                    href="tel:+6479896359"
+                    href="tel:+16479896359"
                     className="w-full bg-slate-50 text-slate-800 py-3.5 rounded-full text-sm font-bold tracking-wide transition-colors text-center block border border-slate-200"
                   >
-                    Call Now: +64 7-989 6359
+                    Call Now: +164 7-989 6359
                   </a>
                 </div>
               </div>

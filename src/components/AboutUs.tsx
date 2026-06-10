@@ -122,10 +122,10 @@ export default function AboutUs() {
             {/* Direct Phone Trust */}
             <div className="flex flex-col sm:flex-row items-center gap-4 pt-4 border-t border-gray-100">
               <a
-                href="tel:+6479896359"
+                href="tel:+16479896359"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-red-hover text-white py-3 px-6 rounded-lg font-bold text-sm transition-all"
               >
-                <span>Call +64 7-989 6359</span>
+                <span>Call +164 7-989 6359</span>
               </a>
               <span className="text-xs text-gray-500 text-center sm:text-left">
                 Speak directly with an expert advisor to discuss your diagnostic concerns.

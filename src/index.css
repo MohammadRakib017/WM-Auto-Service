@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  
+  --color-brand-red: #D62828;
+  --color-brand-red-hover: #b01e1e;
+  --color-brand-dark: #222222;
+  --color-brand-dark-card: #1c1c1c;
+  --color-brand-blue: #EAF6FF;
+  --color-brand-blue-hover: #d2eaff;
+  --color-brand-white: #FFFFFF;
+}
+
+@layer utilities {
+  .clip-diagonal {
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fcfdfe;
+  color: #222222;
+}

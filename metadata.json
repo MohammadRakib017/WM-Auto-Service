@@ -1,0 +1,6 @@
+{
+  "name": "WM Auto Service",
+  "description": "WM Auto Service provides professional auto repair, oil changes, brake repair, engine diagnostics, transmission service, tire services, wheel alignment, battery replacement, and A/C repair in Niagara Falls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
